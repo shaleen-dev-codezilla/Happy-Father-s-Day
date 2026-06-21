@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Gupta Legacy | Father's Day Tribute</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ambient Space Background Elements -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+    <div class="grid-overlay"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-box">G</div>
+                <span class="logo-text">GUPTA LEGACY</span>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#tribute-core" class="nav-link">The Pillars</a>
+                <a href="#timeline" class="nav-link">Our History</a>
+                <a href="#interactive-hub" class="nav-link">Reflection Hub</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Showcase Section -->
+    <header id="hero" class="hero-section">
+        <div class="hero-content">
+            <div class="badge">
+                <span class="badge-dot"></span>
+                A Monumental Father's Day Dedication
+            </div>
+            <h1 class="hero-title">
+                Architects Of Our <br>
+                <span class="gradient-text">Strength & Wisdom</span>
+            </h1>
+            <p class="hero-subtitle">
+                Some families look to history books to find guidance, but we just look at our fathers. An architectural digital monument permanently honoring the lives of <strong>Vimal Gupta</strong> and <strong>Jugal Gupta</strong>.
+            </p>
+            <div class="hero-actions">
+                <a href="#pillar-vimal" class="btn btn-primary">To Papa (Vimal Ji)</a>
+                <a href="#pillar-jugal" class="btn btn-secondary">To Bade Papa (Jugal Ji)</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Dynamic Filter Section -->
+    <section id="tribute-core" class="tribute-section">
+        <div class="section-container">
+            
+            <div class="section-header">
+                <h2 class="section-title">The Dual Pillars</h2>
+                <p class="section-subtitle">Isolate individual dedicated exhibits or view them together as the foundation of our entire ecosystem.</p>
+                
+                <!-- Filter Controls -->
+                <div class="filter-controls">
+                    <button class="filter-btn active" data-target="all">Show Both Together</button>
+                    <button class="filter-btn" data-target="vimal">Vimal Gupta (Papa)</button>
+                    <button class="filter-btn" data-target="jugal">Jugal Gupta (Bade Papa)</button>
+                </div>
+            </div>
+
+            <!-- Dual Layout Core Grid -->
+            <div class="pillars-grid" id="pillarsGrid">
+                
+                <!-- PILLAR ONE: PAPA (VIMAL GUPTA) -->
+                <article class="pillar-card card-blue" id="pillar-vimal" data-pillar="vimal">
+                    <div class="card-tag">The Family Anchor</div>
+                    
+                    <div class="card-hero">
+                        <div class="avatar-block">VG</div>
+                        <div class="hero-meta">
+                            <h3 class="pillar-name">Vimal Gupta</h3>
+                            <p class="pillar-role">My Incredible Papa</p>
+                        </div>
+                    </div>
+
+                    <p class="pillar-desc">
+                        The architect behind our daily happiness, the calm guide who meets every life adversity with patience, and the warmest presence in our household.
+                    </p>
+
+                    <div class="attributes-wrapper">
+                        <h4 class="wrapper-title">Core Architecture</h4>
+                        <div class="metrics-grid">
+                            <div class="metric-box">
+                                <h5>Infinite Patience</h5>
+                                <p>No matter how loud or chaotic the problem, your absolute calmness resolves it.</p>
+                            </div>
+                            <div class="metric-box">
+                                <h5>Silent Sacrifices</h5>
+                                <p>Putting our advancement and comfort ahead of your own desires every single day.</p>
+                            </div>
+                            <div class="metric-box">
+                                <h5>Visionary Mindset</h5>
+                                <p>Providing clear maps through complex problems when standard answers disappear.</p>
+                            </div>
+                            <div class="metric-box">
+                                <h5>Unshaken Integrity</h5>
+                                <p>Teaching us by example that respect, honesty, and hard work are non-negotiable values.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="heart-letter">
+                        <span class="quote-mark">“</span>
+                        <h4 class="letter-tag">A Letter directly to Papa</h4>
+                        <p class="letter-text">
+                            "Papa, thank you for being the foundation I lean on without fear. Your simple, practical way of analyzing heavy situations makes everything feel manageable. Watching you protect us with zero complaints is my biggest inspiration. Happy Father's Day!"
+                        </p>
+                    </div>
+
+                    <button class="action-trigger-btn" onclick="openExhibit('Vimal Gupta Summary', 'Papa, your impact can’t be measured in words. From driving us around to making sure my education and dreams were funded before your own needs, you have defined what real love looks like. This website is just a tiny window into how proud I am to be your child.')">
+                        <span>Read Deep Reflection Logs</span>
+                        <svg class="arrow-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                    </button>
+                </article>
+
+                <!-- PILLAR TWO: BADE PAPA (JUGAL GUPTA) -->
+                <article class="pillar-card card-indigo" id="pillar-jugal" data-pillar="jugal">
+                    <div class="card-tag">The Structural Guard</div>
+                    
+                    <div class="card-hero">
+                        <div class="avatar-block">JG</div>
+                        <div class="hero-meta">
+                            <h3 class="pillar-name">Jugal Gupta</h3>
+                            <p class="pillar-role">Respected Bade Papa</p>
+                        </div>
+                    </div>
+
+                    <p class="pillar-desc">
+                        The definitive pillar of lineage wisdom, the canopy who preserves our multi-generational unity through absolute discipline, foresight, and underlying love.
+                    </p>
+
+                    <div class="attributes-wrapper">
+                        <h4 class="wrapper-title">Legacy Architecture</h4>
+                        <div class="metrics-grid">
+                            <div class="metric-box">
+                                <h5>Lineage Grounding</h5>
+                                <p>The root system ensuring the wider extended family stays bound together with deep mutual care.</p>
+                            </div>
+                            <div class="metric-box">
+                                <h5>Commanding Dignity</h5>
+                                <p>Your authoritative advice naturally creates structural stability and safety in any situation.</p>
+                            </div>
+                            <div class="metric-box">
+                                <h5>Deep Strategy</h5>
+                                <p>Decades of navigating life's challenges, serving as our ultimate multi-generational guide.</p>
+                            </div>
+                            <div class="metric-box">
+                                <h5>Hidden Compassion</h5>
+                                <p>Behind your stern, protective discipline lies a boundless ocean of warmth for the kids.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="heart-letter">
+                        <span class="quote-mark">“</span>
+                        <h4 class="letter-tag">A Letter to Bade Papa</h4>
+                        <p class="letter-text">
+                            "Bade Papa, your principles hold our entire family system high. Thank you for protecting our path, providing invaluable corrections, and showing us how to walk with unmatched self-respect. We honor you today. Happy Father's Day!"
+                        </p>
+                    </div>
+
+                    <button class="action-trigger-btn" onclick="openExhibit('Jugal Gupta Legacy Log', 'Bade Papa, your leadership is the shield of this family. Watching you handle familial duties with fairness and uncompromised strength teaches us responsibility. Your nods of approval mean everything to us. Thank you for being our constant protection.')">
+                        <span>Read Deep Reflection Logs</span>
+                        <svg class="arrow-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                    </button>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Structural Timeline Network -->
+    <section id="timeline" class="timeline-section">
+        <div class="timeline-container">
+            <div class="section-header">
+                <h2 class="section-title">The Foundation Timeline</h2>
+                <p class="section-subtitle">Chronological principles handed down by Bade Papa and Papa that designed our environment.</p>
+            </div>
+
+            <div class="timeline-tree">
+                <div class="timeline-node">
+                    <div class="node-marker"></div>
+                    <div class="node-aside">
+                        <span class="node-phase">Phase I</span>
+                        <h5 class="node-date">The Foundation</h5>
+                    </div>
+                    <div class="node-card">
+                        <h4>Setting the Cornerstones</h4>
+                        <p>How Bade Papa and Papa merged their efforts during early challenging decades to build an unassailable ecosystem of work ethic, reputation, and mutual family trust.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-node">
+                    <div class="node-marker"></div>
+                    <div class="node-aside">
+                        <span class="node-phase">Phase II</span>
+                        <h5 class="node-date">The Shielding</h5>
+                    </div>
+                    <div class="node-card">
+                        <h4>Absorbing Global Storms</h4>
+                        <p>Through economic shifts, stresses, and real-world struggles, they acted as a structural buffer, keeping all pressures away from our education and upbringing.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-node">
+                    <div class="node-marker"></div>
+                    <div class="node-aside">
+                        <span class="node-phase">Phase III</span>
+                        <h5 class="node-date">The Future</h5>
+                    </div>
+                    <div class="node-card">
+                        <h4>Carrying the Torch</h4>
+                        <p>Our commitment to keeping the Gupta family name elevated by mimicking their absolute honesty, resilience, dignity, and deep emotional backing.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Community Submission Sandbox -->
+    <section id="interactive-hub" class="hub-section">
+        <div class="hub-container">
+            <div class="hub-card">
+                <h3>Leave a Live Message for the Pillars</h3>
+                <p>Test out your custom code functionality below. Submit a personal thank you note to append it live to their digital memory bank.</p>
+                <form id="memoryForm" class="memory-form">
+                    <div class="input-group">
+                        <label for="senderName">Your Name</label>
+                        <input type="text" id="senderName" placeholder="e.g., Your Loving Child" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="targetFather">Select Pillar</label>
+                        <select id="targetFather">
+                            <option value="Both Dads">Both (Vimal Ji & Jugal Ji)</option>
+                            <option value="Vimal Gupta">Vimal Gupta (Papa)</option>
+                            <option value="Jugal Gupta">Jugal Gupta (Bade Papa)</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="messageBody">Your Message</label>
+                        <textarea id="messageBody" rows="4" placeholder="Write something from the heart..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary form-submit-btn">Inject Message into Site</button>
+                </form>
+
+                <div class="dynamic-feed" id="dynamicFeed">
+                    <h4 class="feed-title">Live Appended Messages:</h4>
+                    <!-- Dynamic blocks go here via js -->
+                    <div class="feed-item fallback-item">
+                        <p class="feed-text">"Thank you both for everything. This live portal honors you!"</p>
+                        <span class="feed-meta">By default system log • Dedicated to Both Dads</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Core Modal Component -->
+    <div class="modal-overlay" id="globalModal">
+        <div class="modal-window">
+            <h3 class="modal-title" id="modalTitle">Exhibit Summary</h3>
+            <p class="modal-body" id="modalBody">Detailed metrics loaded safely.</p>
+            <button class="btn btn-primary modal-close-btn" onclick="closeExhibit()">Return to Exhibit</button>
+        </div>
+    </div>
+
+    <!-- Monumental Global Footer -->
+    <footer class="monumental-footer">
+        <div class="footer-container">
+            <div class="footer-upper">
+                <div class="footer-brand">
+                    <h4>The Gupta Family Legacy Matrix</h4>
+                    <p>Designed, configured, and built to honor the twin anchors of our home universe.</p>
+                </div>
+                <div class="footer-shortcuts">
+                    <a href="#pillar-vimal">Papa's Wing</a>
+                    <a href="#pillar-jugal">Bade Papa's Wing</a>
+                </div>
+            </div>
+            <div class="footer-lower">
+                <p>&copy; 2026 Designed natively to completely outperform traditional Father's Day cards.</p>
+                <p class="footer-tagline">Built Natively with Pure Fluid Architecture.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main Controller Logic Script Sheet -->
+    <script src="script.js"></script>
+</body>
+</html>
